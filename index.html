@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Move your ASTRA saves</title><link rel="stylesheet" href="./transfer-1109ad9a902f04ec.css"></head>
+<body><main>
+<p class="eyebrow">ASTRA · Save transfer</p><h1>Bring your progress with you</h1>
+<p>Move scores, discoveries, craft settings, history and saved photos to ASTRA’s new address. Your original saves stay on the old site.</p>
+<p id="site"></p><p>Finish your current activity, return to the menu, then close other ASTRA tabs before continuing. If the game reports a save error, use its Player backup before closing that tab. This page transfers stored saves and does not start the game.</p>
+<section><h2>1. Save a full copy</h2><p>On the original site, download your transfer file. Keep it until you have checked your progress at the new address.</p><button id="download">Download full save</button><a id="next" hidden>Open the new transfer page</a></section>
+<section><h2>2. Import at the new address</h2><label for="file">Choose your full ASTRA transfer file</label><input id="file" type="file" accept=".json,application/json"><p id="preview"></p>
+<div id="conflict" hidden><p>This browser already has different saves. Importing replaces conflicting entries with the file’s versions. Entries absent from the file stay here.</p><button id="protect">Download this site’s current save</button><label><input id="confirmed" type="checkbox" disabled> I saved this site’s backup and want to replace conflicting entries.</label></div>
+<button id="apply" disabled>Import and verify saves</button></section>
+<p id="status" role="status" aria-live="polite"></p><a id="play" hidden>Continue to ASTRA</a>
+<small>Your file stays on your device. This page does not upload saves. Existing saves and backups are separate on each browser or device.</small>
+</main><script type="module" src="./transfer-1109ad9a902f04ec.mjs"></script></body></html>
